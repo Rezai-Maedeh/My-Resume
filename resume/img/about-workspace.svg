@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A1A2E"/>
+      <stop offset="100%" stop-color="#0F0F1C"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 180) rotate(90) scale(360)">
+      <stop offset="0%" stop-color="#B82952" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#800F2F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 820) rotate(90) scale(320)">
+      <stop offset="0%" stop-color="#800F2F" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#800F2F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="1000" rx="32" fill="url(#bgGrad)"/>
+  <rect width="900" height="1000" rx="32" fill="url(#glow1)"/>
+  <rect width="900" height="1000" rx="32" fill="url(#glow2)"/>
+
+  <!-- Subtle architectural grid -->
+  <g opacity="0.07" stroke="#F5F1EA" stroke-width="1">
+    <line x1="150" y1="0" x2="150" y2="1000"/>
+    <line x1="300" y1="0" x2="300" y2="1000"/>
+    <line x1="450" y1="0" x2="450" y2="1000"/>
+    <line x1="600" y1="0" x2="600" y2="1000"/>
+    <line x1="750" y1="0" x2="750" y2="1000"/>
+    <line x1="0" y1="200" x2="900" y2="200"/>
+    <line x1="0" y1="400" x2="900" y2="400"/>
+    <line x1="0" y1="600" x2="900" y2="600"/>
+    <line x1="0" y1="800" x2="900" y2="800"/>
+  </g>
+
+  <!-- Code Editor Window -->
+  <rect x="76" y="108" width="748" height="470" rx="22" fill="#121222" stroke="#2D2D46" stroke-width="2"/>
+  <rect x="76" y="108" width="748" height="54" rx="22" fill="#1D1D33"/>
+  <rect x="76" y="140" width="748" height="22" fill="#1D1D33"/>
+  <circle cx="116" cy="135" r="7" fill="#DF5577"/>
+  <circle cx="140" cy="135" r="7" fill="#FFB800"/>
+  <circle cx="164" cy="135" r="7" fill="#22C55E"/>
+  <text x="450" y="140" fill="#9A9AA8" font-family="Consolas, monospace" font-size="16" text-anchor="middle">maedeh_rezai.py — Software &amp; Web</text>
+
+  <!-- Line numbers & code lines -->
+  <g font-family="Consolas, monospace" font-size="19">
+    <text x="110" y="210" fill="#4A4A68">01</text>
+    <text x="160" y="210" fill="#F28BA8">class</text>
+    <text x="228" y="210" fill="#F5F1EA">DeveloperProfile:</text>
+
+    <text x="110" y="252" fill="#4A4A68">02</text>
+    <text x="190" y="252" fill="#93C5FD">name</text>
+    <text x="252" y="252" fill="#9A9AA8">=</text>
+    <text x="276" y="252" fill="#86EFAC">"Maedeh Rezai"</text>
+
+    <text x="110" y="294" fill="#4A4A68">03</text>
+    <text x="190" y="294" fill="#93C5FD">role</text>
+    <text x="252" y="294" fill="#9A9AA8">=</text>
+    <text x="276" y="294" fill="#86EFAC">"Frontend Dev @ Ebtekar AI"</text>
+
+    <text x="110" y="336" fill="#4A4A68">04</text>
+    <text x="190" y="336" fill="#93C5FD">focus</text>
+    <text x="262" y="336" fill="#9A9AA8">=</text>
+    <text x="286" y="336" fill="#FDE68A">["Web", "Python", "AI"]</text>
+
+    <text x="110" y="378" fill="#4A4A68">05</text>
+    <text x="190" y="378" fill="#93C5FD">city</text>
+    <text x="252" y="378" fill="#9A9AA8">=</text>
+    <text x="276" y="378" fill="#86EFAC">"Qom, Iran"</text>
+
+    <text x="110" y="428" fill="#4A4A68">06</text>
+    <text x="160" y="428" fill="#F28BA8">def</text>
+    <text x="206" y="428" fill="#60A5FA">build_product</text>
+    <text x="352" y="428" fill="#F5F1EA">(idea):</text>
+
+    <text x="110" y="470" fill="#4A4A68">07</text>
+    <text x="190" y="470" fill="#C4B5FD">return</text>
+    <text x="272" y="470" fill="#F5F1EA">clean_ui(responsive=True)</text>
+
+    <text x="110" y="512" fill="#4A4A68">08</text>
+    <text x="190" y="512" fill="#6B7280"># Crafting practical digital products</text>
+  </g>
+
+  <!-- Floating UI Preview Card -->
+  <rect x="76" y="616" width="440" height="270" rx="22" fill="#F5F1EA"/>
+  <rect x="104" y="646" width="96" height="28" rx="14" fill="#800F2F" fill-opacity="0.12"/>
+  <text x="152" y="665" fill="#800F2F" font-family="Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">LIVE STACK</text>
+  <text x="104" y="714" fill="#0D0D0F" font-family="Arial, sans-serif" font-size="26" font-weight="800">Web + AI Craft</text>
+  <text x="104" y="748" fill="#4A4A55" font-family="Arial, sans-serif" font-size="16">HTML5 · CSS3 · JS · Python · WP</text>
+
+  <!-- Progress visual bars inside card -->
+  <rect x="104" y="784" width="380" height="10" rx="5" fill="#E3DED3"/>
+  <rect x="104" y="784" width="335" height="10" rx="5" fill="#800F2F"/>
+  <rect x="104" y="814" width="380" height="10" rx="5" fill="#E3DED3"/>
+  <rect x="104" y="814" width="305" height="10" rx="5" fill="#1A1A2E"/>
+  <rect x="104" y="844" width="380" height="10" rx="5" fill="#E3DED3"/>
+  <rect x="104" y="844" width="285" height="10" rx="5" fill="#B82952"/>
+
+  <!-- Floating Dark Card on right -->
+  <rect x="546" y="616" width="278" height="270" rx="22" fill="#23233D" stroke="#36365A" stroke-width="2"/>
+  <circle cx="685" cy="686" r="38" fill="#DF5577" fill-opacity="0.18" stroke="#DF5577" stroke-width="2.5"/>
+  <path d="M669 686L679 696L702 673" stroke="#DF5577" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="685" y="756" fill="#F5F1EA" font-family="Arial, sans-serif" font-size="21" font-weight="700" text-anchor="middle">Ebtekar AI</text>
+  <text x="685" y="784" fill="#A5A2A0" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">Frontend Developer</text>
+  <text x="685" y="814" fill="#22C55E" font-family="Arial, sans-serif" font-size="13" font-weight="600" text-anchor="middle">● Active &amp; Building</text>
+</svg>
